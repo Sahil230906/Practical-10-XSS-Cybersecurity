@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>XSS Demonstration</title>
+</head>
+<body>
+
+    <h2>XSS Demonstration</h2>
+
+    <input id="userInput" placeholder="Enter text">
+
+    <button onclick="displayInput()">Submit</button>
+
+    <div id="output"></div>
+
+    <script>
+        function displayInput() {
+            const input = document.getElementById("userInput").value;
+            document.getElementById("output").innerHTML = input;
+        }
+    </script>
+
+</body>
+</html>
